@@ -1,0 +1,6 @@
+@GestionAiAnalyzer_HostAddress = http://localhost:5047
+
+GET {{GestionAiAnalyzer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
