@@ -12,8 +12,11 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy(FrontendCorsPolicy, policy =>
     {
-        policy
-            .WithOrigins("http://localhost:5173")
+       policy
+            .WithOrigins(
+                "http://localhost:5173",
+                "https://yaninaerivera.github.io"
+            )
             .WithMethods("GET", "POST")
             .WithHeaders("Content-Type");
     });
